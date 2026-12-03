@@ -1,5 +1,12 @@
 # What's new in LGA FrameRev
 
+## v1.19 (2026-12-02)
+
+- **Improved:** La pantalla de inicio aprovecha todo el ancho de la ventana: cuanto más ancha, más miniaturas por fila.
+- **Improved:** En la pantalla de inicio ya no aparecen las herramientas ni los botones de edición: quedan New Project y Open a la izquierda, y al abrir o crear algo vuelve todo el editor.
+- **Fixed:** Un proyecto dibujado sobre el lienzo en blanco, sin ninguna imagen, ya no queda tapado por la pantalla de inicio al abrirlo.
+- **Fixed:** La pantalla de inicio se ve completa al abrir FrameRev: antes quedaba un recuadro negro arriba a la izquierda y el lienzo vacío. (Windows only)
+
 ## v1.18 (2026-11-20)
 
 - **New:** Al abrir FrameRev sin una captura aparece todo lo que abriste antes, guardado o no, agrupado por día y con su miniatura: un clic lo reabre con las anotaciones intactas, aunque hayas cerrado el editor sin guardar.
