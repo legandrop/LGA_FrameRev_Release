@@ -1,5 +1,10 @@
 # What's new in LGA FrameRev
 
+## v1.20 (2026-12-04)
+
+- **New:** Al seleccionar un rectángulo, una elipse o un trazo aparece una manija violeta en su esquina: arrastrala y soltá donde va la nota para crear la flecha y el texto juntos; si después movés el texto, la flecha lo sigue apuntando a la marca.
+- **Fixed:** Arrastrar el punto del medio de una línea o una flecha la dobla en curva; para moverla, arrastrá el trazo.
+
 ## v1.19 (2026-12-02)
 
 - **Improved:** La pantalla de inicio aprovecha todo el ancho de la ventana: cuanto más ancha, más miniaturas por fila.
